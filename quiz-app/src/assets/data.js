@@ -1,0 +1,42 @@
+export const data = [
+  {
+    question: "Which device is required for the Internet connection?",
+    option1: "Modem",
+    option2: "Router",
+    option3: "LAN Cable",
+    option4: "Pen Drive",
+    ans: 1,
+  },
+  {
+    question: "Which continent has the highest number of countries?",
+    option1: "Asia",
+    option2: "Europe",
+    option3: "North America",
+    option4: "Africa",
+    ans: 4,
+  },
+  {
+    question: "Which planet is known as the Red Planet?",
+    option1: "Earth",
+    option2: "Mars",
+    option3: "Jupiter",
+    option4: "Venus",
+    ans: 2,
+  },
+  {
+    question: "What is the capital city of Japan?",
+    option1: "Seoul",
+    option2: "Beijing",
+    option3: "Tokyo",
+    option4: "Bangkok",
+    ans: 3,
+  },
+  {
+    question: "Who is known as the Father of Computers?",
+    option1: "Charles Babbage",
+    option2: "Alan Turing",
+    option3: "Bill Gates",
+    option4: "Steve Jobs",
+    ans: 1,
+  },
+];
